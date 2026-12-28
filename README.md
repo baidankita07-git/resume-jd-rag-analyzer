@@ -1,5 +1,7 @@
 # Resume vs. Job Description RAG Gap Analyzer
 
+https://github.com/user-attachments/assets/92ac5eee-f534-4084-a8a7-6322a6bfa9b2
+
 An end-to-end, framework-free Retrieval-Augmented Generation (RAG) pipeline built in Python to compare candidate resumes against target job descriptions, identify skill gaps, and generate tailored technical interview questions.
 
 ## Architecture & Tech Stack
